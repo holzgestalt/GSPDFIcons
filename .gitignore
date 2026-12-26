@@ -1,0 +1,4 @@
+obj/
+*.d
+__pycache__/
+Tests/pdfs/
